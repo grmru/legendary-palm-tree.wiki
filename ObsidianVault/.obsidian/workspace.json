@@ -4,15 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "af0769e7825de6eb",
+        "id": "42662cfa99fde7ff",
         "type": "tabs",
         "children": [
           {
-            "id": "353e4652d3c7e51f",
+            "id": "3332f6610f1f22be",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "create a link.md",
+                "mode": "source",
+                "source": false
+              }
             }
           }
         ]
@@ -81,6 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "create a link.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,6 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "create a link.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -118,7 +124,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "create a link.md"
+              }
             }
           }
         ]
@@ -138,7 +146,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "353e4652d3c7e51f",
+  "active": "3332f6610f1f22be",
   "lastOpenFiles": [
     "create a link.md",
     "Welcome.md"
