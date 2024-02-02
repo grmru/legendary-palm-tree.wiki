@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "5afc5b31ccfecf10",
+        "id": "fd4d24344f6ced38",
         "type": "tabs",
         "children": [
           {
-            "id": "3e342759a1f919f9",
+            "id": "c09ef931d93c4a91",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -81,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -98,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -120,17 +118,14 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Home.md"
-              }
+              "state": {}
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -142,12 +137,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e326faf42ce04599",
+  "active": "c09ef931d93c4a91",
   "lastOpenFiles": [
+    "Home.md",
     "create a link.md",
     "create-a-link.md",
     "Руководство-оператора.md",
-    "Home.md",
     "Welcome.md"
   ]
 }
